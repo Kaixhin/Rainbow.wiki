@@ -12,6 +12,9 @@ Are losses summed or averaged across a minibatch?
 Could you provide more info on the importance of σ_0 and how noise generation differs for you between CPU and GPU?
 > 4) it's not critical in many games, however it can affect quite significantly a handful, and median scores can be quite sensible to games who's performance is close to the median itself. It's something I observed only on some GPUs, placing the noise generation on CPU seems the safer way to go.
 
+The data-efficient Rainbow paper mentioned using a max gradient norm of 10 for both the normal and data-efficient versions, but I didn't see this in the original paper. Can you confirm if it is/isn't used?
+> Yes, a max gradient norm of 10 was used indeed in both papers. This is not however a particularly sensitive hyper-parameter.
+
 ---
 
 Matteo also noted that using the importance weights in the experience replay priorities worked better for Rainbow.
